@@ -1,0 +1,1 @@
+ref: phanan/htaccess: A collection of useful .htaccess snippets.
