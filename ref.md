@@ -1,1 +1,1 @@
-ref: phanan/htaccess: A collection of useful .htaccess snippets.
+ref: [phanan/htaccess](https://github.com/phanan/htaccess)
